@@ -21,6 +21,29 @@ AI Data Analyst Assistant is an interactive web application that enables users t
 • Google Gemini API
 • Git
 • GitHub
+## 📸 Screenshots
+
+### 🏠 Home Page
+
+![Home Page](assets/screenshots/home.png)
+
+---
+
+### 📊 Dashboard
+
+![Dashboard](assets/screenshots/dashboard.png)
+
+---
+
+### 📈 Charts
+
+![Charts](assets/screenshots/charts.png)
+
+---
+
+### 🤖 AI Insights
+
+![AI Insights](assets/screenshots/ai-insights.png)
 
 ## Live Demo
 https://ai-data-analyst-assistant-1.streamlit.app/
